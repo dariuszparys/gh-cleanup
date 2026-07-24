@@ -59,3 +59,7 @@ go test ./...
 ```
 
 Data access lives in `internal/gh` (a thin wrapper around the `gh` CLI); the Bubble Tea UI lives in `internal/ui`.
+
+## License
+
+[MIT](LICENSE)
